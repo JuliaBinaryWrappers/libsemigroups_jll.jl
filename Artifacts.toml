@@ -1,174 +1,174 @@
 [[libsemigroups]]
 arch = "aarch64"
-git-tree-sha1 = "5d8956d66af560029e5bf3b348192700b62cd971"
+git-tree-sha1 = "d245e3a54f9d7dc5c7dfae51106efbdb9057d922"
 os = "macos"
 
     [[libsemigroups.download]]
-    sha256 = "caa2920a3f849693ef93efd092998911862b0390c0790fd06f3218af71787759"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.aarch64-apple-darwin.tar.gz"
+    sha256 = "fa4d6434814c8e5f992dcef4240dafa1622aa4d8df8f097d25cae48c8a79d53d"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.aarch64-apple-darwin.tar.gz"
 [[libsemigroups]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "1660e0ee04c3fbe92bf6acf8285252c3123c9749"
+git-tree-sha1 = "6a03c98f7a319dcbaaf186650ec395ecc0713f06"
 libc = "glibc"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "663f586351e020ad5e93f8b6459b12f41423215d9ff2b96bafb474a74455f293"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.aarch64-linux-gnu-cxx11.tar.gz"
+    sha256 = "ff46a20c60d6df6296b32d7434eba937c0e72dd31c8e1ad6cb0e6400b0aef60f"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.aarch64-linux-gnu-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bae708b9bfc41c5e85ffc594d8d9ca52d17b926e"
+git-tree-sha1 = "4720599fe7a085c977fe8b3ee7dc3323735b9181"
 libc = "musl"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "a21ea5f1905f8a35b9b2e4a0a91af73784d61db5ea8ce40f0ab395eb24066704"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.aarch64-linux-musl-cxx11.tar.gz"
+    sha256 = "13d49d62ca3f939447d6c85cd24f28ba7f1a4aa4087bc07cb6f3a987df6fc90f"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.aarch64-linux-musl-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "aarch64"
-git-tree-sha1 = "8dee15edccc87b1d1d51bfdbf52f654c116483e8"
+git-tree-sha1 = "b66bb37dffcefeb24404f0653fc741cc3b6b460d"
 os = "freebsd"
 
     [[libsemigroups.download]]
-    sha256 = "f27c54d5259a9779c8ea20bdb567e786e1135ebff5be436c7b8fda3ecdfce7a0"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "8b8ede142ba86e99ea110d7f07862328e4a6fa71444cc9b12da1dd51e0811c30"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.aarch64-unknown-freebsd.tar.gz"
 [[libsemigroups]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "420a562583d9d5fe62d0e5c9067a56fc23aba421"
+git-tree-sha1 = "a39d88c302f221f0f656efa27eb67aa623924daf"
 libc = "glibc"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "98f2318ec869f9460af52310b2d52b3f07fcdc2f3072d51d18e6f2ef16e11f73"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "003b3829877397404adce13812bcbc0e7985385d3a2e61522831c2c7899f38b6"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "armv6l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "187f22592c6715588ba175d96bc24732578b2190"
+git-tree-sha1 = "da7b68000c99d16d1eaf2de6a86b4f1f97ef8029"
 libc = "musl"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "582b7e8ccdf6b5887e1b3a124e29c321d924dda27fb7724bd08fc9e1461f0077"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.armv6l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "c1cf01469b1902e7b10e3a11f8a5c6b112e56bd9cabf55fb9842d847c7690cfd"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5f3c8fcf4d2a84bf2570b152386618f063d1936e"
+git-tree-sha1 = "44c8ad0457c96191e71ad6e30414b36d6f69051c"
 libc = "glibc"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "13119c4c73a4c4e3563eb399dcc7cb06266535db5716d9ce3c9ecfd55d6e5632"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    sha256 = "c85d76b573f22372f8aef7c45984590816a884e68e7c2fa098995f78855590ec"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "armv7l"
 call_abi = "eabihf"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "d37305b5c8d14104619c5be607044349ad245f32"
+git-tree-sha1 = "74b7561cc26860c14575a90781f97b4beb744917"
 libc = "musl"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "7f59fa299570a42c10badec057889fa57cd92945f21a06966fb454f69008a22e"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.armv7l-linux-musleabihf-cxx11.tar.gz"
+    sha256 = "ff8c2d2d0bea0e9e1e608ff05fccd0d019dd06aa33ecca755a0f53137f95d783"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "25bae8bd758446a7a72ac69bbc6075999d74df89"
+git-tree-sha1 = "1787dfe5760644d1b8abe7d8950747c9e2b1cf73"
 libc = "glibc"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "80415ab821c905275ec8b82e6bee5edee89462eff5604012b36e9ad182b3a2a7"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.i686-linux-gnu-cxx11.tar.gz"
+    sha256 = "e451473132270890193a5a89e6f6d8204615d549d16c1faadb1248960b2c3d1d"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.i686-linux-gnu-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "caaccc6f97d92a6c687154abcef48bbc8749936a"
+git-tree-sha1 = "35d2ca3d720a61950571436c6d71dbdafecf4352"
 libc = "musl"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "1f48be3c7a6926ba96d56daa8ffd4aa55d2fcb668eaac4614cdc054238e3795f"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.i686-linux-musl-cxx11.tar.gz"
+    sha256 = "85a8108cec3ac617deafa4a6179eaa155f1d0b621123080b9768b33032bcd1a7"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.i686-linux-musl-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "i686"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "da1f313273721ca912447b65dccbba5ba0eb0c91"
+git-tree-sha1 = "104a6d6cab614eaa8dca731f2265ebd9e7644bcc"
 os = "windows"
 
     [[libsemigroups.download]]
-    sha256 = "45a2c9dc6089a3455813379437d27f5d17c03cf7c36776468278efd9bdf40be2"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.i686-w64-mingw32-cxx11.tar.gz"
+    sha256 = "46b936d332038641500f41fb90584e02366006587a7a23cfbb548fd81b5838c0"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.i686-w64-mingw32-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "5e415aac2c90c9ef577f9b7499057d24a69d5ad2"
+git-tree-sha1 = "1af21ee0804416a63d2ccc59264eeaae9f0ba67b"
 libc = "glibc"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "fdb577210ab5e2018988f7442eb133000870437c27c66bd2a1d63a6280607b44"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.powerpc64le-linux-gnu-cxx11.tar.gz"
+    sha256 = "098e8feb9393a48ae8b4d4c5bbc95d726c3d70971ce4f282f9176c03a7b62e8f"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.powerpc64le-linux-gnu-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "riscv64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "0b1e27992abaf08efc39921abca3ba3ee4eed8ab"
+git-tree-sha1 = "793730e3984ae2568dc70d2696b7065a9fcfc1c5"
 libc = "glibc"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "aafeb456a8e63d45d929bcc20a36d7d1aba3a9fe0d2be07c235e27acb104c73a"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.riscv64-linux-gnu-cxx11.tar.gz"
+    sha256 = "adb6b25981c771dadd42152c3171e5cb8dad6ee25562a69a1116f457ba85053f"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.riscv64-linux-gnu-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "x86_64"
-git-tree-sha1 = "4660d86efbf425c94b34ac25fdcd637855e04793"
+git-tree-sha1 = "ec80c31e6aae5a1566ba6fc4ef13943c5b5e5366"
 os = "macos"
 
     [[libsemigroups.download]]
-    sha256 = "77683dab482c17e39968c92942bd3b09a15133d3f14d55994f86aa2f4c3b57b1"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.x86_64-apple-darwin.tar.gz"
+    sha256 = "e3b2377c8f102d9c872b2db5807fe2d2be6894fd7a4db13e31b137eca5c25d4e"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.x86_64-apple-darwin.tar.gz"
 [[libsemigroups]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "229c38ee4d5592aa5b4ef8176d294ece04b4764a"
+git-tree-sha1 = "d9922b8c664b9d1455749ed7609ee61e29f37138"
 libc = "glibc"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "3e142507b74ee53e3ca53653df2db7b27b18a74ee0206f96120e5f7d44bbbdd3"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.x86_64-linux-gnu-cxx11.tar.gz"
+    sha256 = "8f83f7f4a7709cc0891d0189759657ab616352d1f960c19766467f929b1f1e53"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.x86_64-linux-gnu-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "aa150f468423f2fce06241dd50f6b65f2b5a70f0"
+git-tree-sha1 = "9720bfb72b2752f85406d693a323b52f46197baa"
 libc = "musl"
 os = "linux"
 
     [[libsemigroups.download]]
-    sha256 = "f0f69b0aacc8015442828a67081009025e2bcdaee0e4517a03429e3c5e27489b"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.x86_64-linux-musl-cxx11.tar.gz"
+    sha256 = "11eaabfc90ab9ce66b9245a6aa37ea83cbd6487b9e0cd56f907cc8b01f74d747"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.x86_64-linux-musl-cxx11.tar.gz"
 [[libsemigroups]]
 arch = "x86_64"
-git-tree-sha1 = "54a267f8470becb1d4ee5e1cfc3e64499142224b"
+git-tree-sha1 = "08edfcc1f2a2195ed4cc110ea3ce81ff92d99d28"
 os = "freebsd"
 
     [[libsemigroups.download]]
-    sha256 = "9968548ccda9204a8bb52a98ab875d35c6dcbcd839e5f6e597a1379ffa32ee71"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "045941b0ac19f1bef2f618948ecdb83a481c8c76af4b92db5bac8f526d27f079"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.x86_64-unknown-freebsd.tar.gz"
 [[libsemigroups]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
-git-tree-sha1 = "bb7ffb46f4e870bb5f7d418975801c0489d16b4b"
+git-tree-sha1 = "aed6b7ddbed64b137660fb908ade45cc3f80f9b7"
 os = "windows"
 
     [[libsemigroups.download]]
-    sha256 = "4d9b18f43a4bbc442235dba4fc55c95fe036f6bf932ac0014c69183277f692fa"
-    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.3+0/libsemigroups.v3.6.3.x86_64-w64-mingw32-cxx11.tar.gz"
+    sha256 = "a3682a91d0870c0eb072ec6e07e0eaa472af8b7e56eab8867c2bbeec8b7c85cf"
+    url = "https://github.com/JuliaBinaryWrappers/libsemigroups_jll.jl/releases/download/libsemigroups-v3.6.4+0/libsemigroups.v3.6.4.x86_64-w64-mingw32-cxx11.tar.gz"
